@@ -1,12 +1,12 @@
 ticker,recent_form4_filings
 MU,21
 APP,11
-ECHO,4
 MPC,7
-TWLO,14
+ECHO,4
 GEV,4
-BE,13
 FIS,5
+TWLO,14
+BE,13
 SJM,16
 SMCI,23
 EXE,5
@@ -28,4 +28,4 @@ NVDA,18
 WDC,42
 CEG,2
 PCG,7
-SBAC,3
+SBAC,5
